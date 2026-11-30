@@ -22,7 +22,8 @@ updates:
     schedule:
       interval: "daily"
 
-  # Each mockup is an independent uv project, with its own uv.lock: one pull request per update and directory
+  # Each mockup is an independent uv project, with its own uv.lock.
+  # Updates of the same dependency are grouped across all directories: one pull request per dependency update.
   - package-ecosystem: "uv"
     directories:
       - "/"
@@ -33,3 +34,8 @@ updates:
       - "/src/PRIP"
     schedule:
       interval: "daily"
+    groups:
+      same-dependency-across-directories:
+        group-by: dependency-name
+        patterns:
+          - "*"

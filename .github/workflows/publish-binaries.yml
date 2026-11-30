@@ -18,6 +18,14 @@ name: Publish Docker images
 on:
   pull_request: # pull requests
     types: [opened, synchronize, reopened]
+    # Run this workflow only for changes that can impact the Docker images or the rs-demo tests
+    # (avoid it for documentation, Dependabot configuration, other workflows ...)
+    paths:
+      - 'src/**'
+      - 'pyproject.toml'
+      - 'uv.lock'
+      - '.github/scripts/**'
+      - '.github/workflows/publish-binaries.yml'
   push:
     branches: [develop, main] # pushes on the 'develop' or 'main' branches
     tags: ['**'] # new git tags (including hierarchical tags like v1.0/beta)
