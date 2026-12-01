@@ -23,7 +23,8 @@ updates:
       interval: "daily"
 
   # Each mockup is an independent uv project, with its own uv.lock.
-  # Updates of the same dependency are grouped across all directories: one pull request per dependency update.
+  # Updates of the same dependency are grouped across all directories: one pull request per dependency update,
+  # except for the boto group.
   - package-ecosystem: "uv"
     directories:
       - "/"
@@ -35,6 +36,14 @@ updates:
     schedule:
       interval: "daily"
     groups:
+      # boto3 needs the matching botocore, and aiobotocore (pulled by s3fs in DPR) pins botocore
+      # to a narrow range: they can only be updated together, in a single pull request for all directories.
+      # A dependency goes to the first group that matches it, so this group must stay before the next one.
+      boto:
+        patterns:
+          - "boto3"
+          - "botocore"
+          - "aiobotocore"
       same-dependency-across-directories:
         group-by: dependency-name
         patterns:
