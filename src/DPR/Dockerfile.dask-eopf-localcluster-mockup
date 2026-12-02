@@ -76,7 +76,7 @@ RUN \
 RUN python -c "import site, pathlib; pathlib.Path(site.getsitepackages()[0], 'dpr_mockup.pth').write_text('/src/DPR\n')"
 
 # Install and auto configure opentelemetry
-RUN pip install --only-binary=:all: opentelemetry-distro opentelemetry-exporter-otlp "opentelemetry-instrumentation-eopf>=0.2.7" && \
+RUN pip install --only-binary=:all: opentelemetry-distro opentelemetry-exporter-otlp "opentelemetry-instrumentation-eopf>=0.3.0" && \
     opentelemetry-bootstrap -a install && \
     layer-cleanup.sh
 
