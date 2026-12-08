@@ -26,6 +26,11 @@ The Docker images are published on the GitHub Container Registry:
 `ghcr.io/rs-python/rs-testmeans_<station>-station-mock` (`adgs`, `cadip`, `lta`, `prip`) and
 `ghcr.io/rs-python/dask/mockup/<mode>` (`local` or `k8s`) for the DPR mockup.
 
+To debug the mock processor with breakpoints, use one of these existing images and follow
+[Debug a processor locally](https://github.com/RS-PYTHON/rs-documentation/blob/develop/docs/developers/debug-processor.md).
+Mount the checkout so the mock processor package is imported from its `src/DPR` project.
+The legacy `/localcluster` image still published by some build jobs is not required by this debug workflow.
+
 ## Getting started
 
 The mockups are started by the [local mode](https://github.com/RS-PYTHON/rs-demo/blob/develop/docs/local-mode.md)
