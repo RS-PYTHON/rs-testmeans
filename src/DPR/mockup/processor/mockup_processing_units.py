@@ -144,9 +144,9 @@ def normalize_attrs(attrs: dict, product_name: str, product_type: str) -> dict:
     properties["start_datetime"] = "2026-01-01T00:00:00+00:00"
     properties["end_datetime"] = "2026-01-01T00:00:00+00:00"
     properties["created"] = "2026-01-01T00:00:00+00:00"
-    properties["eopf:type"] = product_type
     properties["product:type"] = product_type
-    properties["product:timeliness_category"] = "NRT-3h"
+    properties["product:timeliness"] = "PT3H"
+    properties["product:timeliness_category"] = "NRT"
     properties["processing:level"] = "L0"
 
     return attrs

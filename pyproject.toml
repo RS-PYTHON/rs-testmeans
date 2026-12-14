@@ -31,7 +31,7 @@ dependencies = [
     "pyyaml>=6.0.1,<7",
     "crcmod>=1.7,<2",
     "fastapi>=0.135.1,<0.166",
-    "uvicorn>=0.27.1,<0.56",
+    "uvicorn>=0.27.1,<0.57",
     "odata-query",
     "starlette>=1.0.1,<2",
 ]
