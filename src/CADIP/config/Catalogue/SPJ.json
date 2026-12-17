@@ -153,6 +153,28 @@
       "DownlinkStop": "2025-10-10T14:57:22.000Z",
       "DownlinkStatusOK": true,
       "DeliveryPushOK": true
+    },
+    {
+      "Id": "8f4e2a1b-9c3d-4e5f-a6b7-1c2d3e4f5a6b",
+      "SessionId": "CRIA_20280103162750000029",
+      "NumChannels": 1,
+      "PublicationDate": "2028-01-03T16:45:00.000Z",
+      "Satellite": "CRA",
+      "StationUnitId": "00",
+      "StationId": "SGS_",
+      "DownlinkOrbit": 29,
+      "AcquisitionId": "29_A1",
+      "AntennaId": "MSP21",
+      "FrontEndId": "01",
+      "Retransfer": false,
+      "AntennaStatusOK": true,
+      "FrontEndStatusOK": true,
+      "PlannedDataStart": "2028-01-03T16:27:50.000Z",
+      "PlannedDataStop": "2028-01-03T16:36:50.000Z",
+      "DownlinkStart": "2028-01-03T16:27:50.000Z",
+      "DownlinkStop": "2028-01-03T16:45:00.000Z",
+      "DownlinkStatusOK": true,
+      "DeliveryPushOK": true
     }
   ]
 }
